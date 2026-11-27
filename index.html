@@ -1,0 +1,43 @@
+<html>
+
+<body>
+  <style>
+  .marquee-container {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+  }
+
+  .marquee-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-left 10s linear infinite;
+  }
+
+  /* Pause animation on hover */
+  .marquee-container:hover .marquee-text {
+    animation-play-state: paused;
+  }
+
+  /* Respect user motion preferences for accessibility */
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-text {
+      animation: none;
+      padding-left: 0;
+    }
+  }
+
+  @keyframes scroll-left {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+</style>
+  <div class="marquee-container">
+  <span class="marquee-text"><h1>Sreenivasa Reddy Mulinti</h1></span>
+</div>
+  <p>Welcome to my website!</p>
+  <img src="https://content.codecademy.com/articles/github-pages-via-web-app/happy-ice-cream.gif" />
+</body>
+
+</html>
